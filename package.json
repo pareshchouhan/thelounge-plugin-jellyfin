@@ -1,0 +1,27 @@
+{
+  "name": "thelounge-plugin-jellyfin",
+  "version": "0.1.0",
+  "description": "The Lounge plugin with /np and /jellyfin commands for a Jellyfin server",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "thelounge",
+    "thelounge-plugin",
+    "jellyfin",
+    "now-playing"
+  ],
+  "repository": "github:pareshchouhan/thelounge-plugin-jellyfin",
+  "thelounge": {
+    "name": "Jellyfin",
+    "supports": ">=4.4.0"
+  }
+}
