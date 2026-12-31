@@ -19,7 +19,11 @@
     "jellyfin",
     "now-playing"
   ],
-  "repository": "github:pareshchouhan/thelounge-plugin-jellyfin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pareshchouhan/thelounge-plugin-jellyfin.git"
+  },
   "thelounge": {
     "name": "Jellyfin",
     "supports": ">=4.4.0"

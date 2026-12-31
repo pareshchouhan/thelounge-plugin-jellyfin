@@ -8,7 +8,7 @@ A [The Lounge](https://thelounge.chat) plugin that shares what you're playing on
 Run this as the user that runs The Lounge, then restart The Lounge:
 
 ```sh
-thelounge install file:/path/to/thelounge-plugin-jellyfin
+thelounge install thelounge-plugin-jellyfin
 ```
 
 The machine running The Lounge must be able to reach your Jellyfin server.
